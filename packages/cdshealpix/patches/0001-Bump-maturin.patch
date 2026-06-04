@@ -1,0 +1,31 @@
+From 5a7162787f57d02b6c6bd3d5085887992a26e67b Mon Sep 17 00:00:00 2001
+From: MARCHAND MANON <manonmarchand22@gmail.com>
+Date: Thu, 4 Jun 2026 11:57:50 +0200
+Subject: [PATCH] maturin 1.12.3 or upper is required to use stable rust
+
+---
+ pyproject.toml | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 9633af9..264020f 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -32,7 +32,7 @@ changelog = "https://github.com/cds-astro/cds-healpix-python/blob/master/CHANGEL
+ 
+ # Build a cdshealpix-x.x.x.tar.gz containing sources (from maturin).
+ [build-system]
+-requires = ["maturin>=0.13"]
++requires = ["maturin>=1.12.3"]
+ build-backend = "maturin"
+ 
+ [tool.maturin]
+@@ -86,4 +86,4 @@ convention = "numpy"  # Accepts: "google", "numpy", or "pep257"
+ [tool.pytest.ini_options]
+ addopts = "--doctest-modules --ignore-glob=python/cdshealpix/tests/test_bench*"
+ doctest_optionflags = "NORMALIZE_WHITESPACE"
+-testpaths = "python"
+\ No newline at end of file
++testpaths = "python"
+-- 
+2.54.0

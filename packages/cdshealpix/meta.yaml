@@ -1,0 +1,20 @@
+package:
+  name: cdshealpix
+  version: 0.8.1
+  tag:
+    - rust
+  top-level:
+    - cdshealpix
+source:
+  url: https://files.pythonhosted.org/packages/05/e9/531fb7d7dbff947f566cfd6322eae1b30586f0bcde327670fae7a8c61b9c/cdshealpix-0.8.1.tar.gz
+  sha256: b5c23d66f22a67b5a4429aa9ebd3b60a9c94467f2de8218ee46cff37338cab7c
+  patches:
+    - patches/0001-Bump-maturin.patch
+requirements:
+  run:
+    - astropy
+about:
+  home: https://cds-astro.github.io/cds-healpix-python/
+  PyPI: https://pypi.org/project/cdshealpix
+  summary: HEALPix manipulation package
+  license: BSD-3-Clause
