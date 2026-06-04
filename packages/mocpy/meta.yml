@@ -1,0 +1,24 @@
+package:
+  name: mocpy
+  version: 0.20.0
+  tag:
+    - rust
+  top-level:
+    - mocpy
+requirements:
+  run:
+    - astropy
+    - numpy
+source:
+  url: https://files.pythonhosted.org/packages/24/d1/2d524e558c170c22c1eff0b67da03cc82072ddf3a203ddf66b90828f2c58/mocpy-0.20.0.tar.gz
+  sha256: a593519e28eef91635ca151fc8b258ac6a56ae6c5c714bfdffc8ab167911f477
+  patches:
+    - patches/0001-Bump-maturin.patch
+about:
+  home: https://cds-astro.github.io/mocpy/
+  PyPI: https://pypi.org/project/mocpy/
+  summary: Multi-Order Coverage manipulation
+  license: BSD 3-Clause
+extra:
+  recipe-maintainers:
+    - ManonMarchand

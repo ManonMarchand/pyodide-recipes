@@ -1,0 +1,25 @@
+From 15919b03ad5d7c54fd5c95ba2fa9b0d7e7586080 Mon Sep 17 00:00:00 2001
+From: MARCHAND MANON <manonmarchand22@gmail.com>
+Date: Thu, 4 Jun 2026 11:48:39 +0200
+Subject: [PATCH] maturin 1.12.3 or upper is required to use stable rust
+ toolchain
+
+---
+ pyproject.toml | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/pyproject.toml b/pyproject.toml
+index 2e2de57..212d810 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -80,7 +80,7 @@ Changelog = "https://github.com/cds-astro/mocpy/blob/master/CHANGELOG.md"
+ 
+ # Build a mocpy-x.x.x.tar.gz containing sources (from maturin).
+ [build-system]
+-requires = ["maturin>=0.13"]
++requires = ["maturin>=1.12.3"]
+ build-backend = "maturin"
+ 
+ [tool.maturin]
+-- 
+2.54.0
